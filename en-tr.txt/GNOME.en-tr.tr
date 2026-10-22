@@ -1,0 +1,150 @@
+Accerciser
+Uygulamanıza bir erişilebilirlik çalışma alanı verin
+Accerciser Erişilebilirlik Gezgini
+Alt panel için öntanımlı eklenti yerleşimi
+Üst panel için öntanımlı eklenti yerleşimi
+Öntanımlı olarak etkisizleştirilmiş eklentilerin bir listesi
+Vurgulama süresi
+Erişilebilir düğümler seçilirken vurgulama kutusunun süresi
+Vurgulama kenarlık rengi
+Vurgulama kenarlığının rengi ve matlığı.
+Vurgulama doldurma rengi
+Vurgulama doldurmasının rengi ve matlığı.
+API Tarayıcısı
+Şimdiki erişilebilirliğin çeşitli metodlarına gözat
+Gizli öznitelikleri sakla
+Yöntem
+Özellik
+Değer
+IPython Konsolu
+Şimdiki seçili erişilebilirliği işlemek için etkileşimli konsol
+Olay izleyici
+Olayları İ_zle
+Seçimi Temiz_le
+Her şey
+Seçilmiş uygulama
+Seçili erişilebilirlik
+Kaynak
+Olay İzleyici
+Seçili türlerden ve kaynaklardan oluşan olayları göster
+Son olay girdisini
+Olay kaydetmeyi başlat/durdur
+Olay kaydını temizle
+Çocuk sayısı
+(tanım yok)
+Tanım
+Durumlar
+Göster
+İlişkiler
+Öznitelikler
+_Erişilebilirlik
+Eylemi gerçekleştir
+E_ylem
+ID
+Araç takımı
+Sürüm
+_Uygulama
+Kol_leksiyon
+0, 0
+Göreceli konum
+Boyut
+PARÇA
+Katman
+MDI-Z-sırası
+Alfa
+Mutlak konum
+_Bileşen
+_Masaüstü
+Yereller:
+_Döküman
+Hiper bağ
+_Hipermetin
+Konum
+Tanım
+Yerel
+_Görüntü
+_Giriş Yardımcısı
+Hepsini Seç
+_Seçim
+Akışkan İçe_rik
+Başlık:
+Özet:
+Seçilmiş sütunlar
+Seçilmiş satırlar
+Sütunlar
+Satırlar
+Tablo bilgisi
+isim (x,y)
+Başlık:
+Kapsar:
+Satır
+Sütun
+Seçilmiş Hücre
+_Tablo
+Metin
+Ofset
+Öntanımlıları kapsa
+Başlangıç: 0
+Son: 0
+_Metin
+Şimdiki değer
+En az artış
+En fazla değer
+En az değer
+Değe_r
+bilinmiyor
+Arayüz Gösterici
+Çeşitli arayüz özelliklerini görüntülemeye izin verir
+(uygulanmamış)
+İsim
+URI
+Başla
+Son
+Çok fazla seçilebilir çocuk
+(Düzenlenebilir)
+Çabuk Seçim
+Çeşitli erişilebilirlikleri çabucak seçebilecek yöntemlete sahip eklenti.
+Son odaklanılan erişilebilirliği incele
+Fare altındaki erşilebilirliği incele
+Native
+Dogtail
+LDTP
+Betik Türü
+Betik Kaydedici
+Dogtail tarzı betikler oluşturur
+Şimdiki betik kaybolacak.
+Silmeyi onayla
+Şe_ma:
+Doğrul_a
+Beklemede
+Tanım yok
+AT-SPI Doğrulayıcı
+Uygulama erişilebilirliğini doğrular
+Seviye
+Rol
+Kaydediliyor
+Doğrulanıyor
+HARİÇ
+HATA
+UYARI
+BİLGİ
+HATA AYIKLAMA
+Temel
+Temel GUI uygulama erişilebilirliğini test eder
+sorgulanabilir %s odaklanılabilir ya da seçilebilir değil
+etkileşimli %s sorgulanabilir değil
+birden fazla odaklanılmış parça
+%s has no text interface
+Asıl içindeki %s indeksi alt indeks ile uyuşmuyor
+%s ilişkisi için kayıp karşılık
+%s eksik isim veya etiket
+odaklanabilir %s için tablo arayüzü var, seçim arayüzü yokbutton has focused state without focusable state
+%1s %3s durumu hariç %2s durumunda
+%s bir kümeye ait değil
+%(rolename)s indeks %(num)d satır ve sütun ile uyuşmuyorparent indexrow and column index
+%(rolename)s ana indeksi %(num1)d satır ve sütun indeksi %(num2)d ile uyuşmuyor
+%s için bir isim veya tanım yok
+_Tercihler...
+İçeri_k
+Accerciser masaüstünüzdeki uygulamaları göremedi. Bu sorunu çözmek için masaüstü erişilebilirliğini etkinleştirmelisiniz. Şimdi etkinleştirmek ister misiniz?
+Not: Değişiklikler sadece çıkış yaptıktan sonra etkinleşecektir.

@@ -1,0 +1,9 @@
+# Python önbelleği
+__pycache__/
+*.ipynb_checkpoints/
+.venv/
+venv/
+
+# Büyük veri setleri ve geçici dosyalar
+gnome_en_tr.zip
+gnome_data/
