@@ -30,3 +30,6 @@ Kural tabanlı lemmatizasyon (Zeyrek) algoritmasının yarattığı "Aşırı Bu
 
 ### Gelecek Çalışmalar (Future Work)
 mBERT (Multilingual BERT) gibi Transformer modellerinin mevcut kısa arayüz metinleri için donanım/fayda maliyetini karşılamadığı tespit edilmiş olup; sonraki fazlarda cümle bağlamı odaklı (contextual) başarı testleri planlanmaktadır.
+
+Hafta 4: Pilot Test ve Nihai Sözlük Üretimi
+Tüm GNOME veri seti üzerinden stopword filtreli semantik kümeleme çalıştırılarak veri seyrekliği giderildi. Üretilen elit terminoloji adayları üzerinden yapılan 'İnsan Denetimi (Human-in-the-loop)' pilot testi sonucunda %70.73 Nihai Doğruluk (Accuracy) oranına ulaşılarak açık kaynak ekosistemi için "Altın Standart" bir İngilizce-Türkçe sözlük başarıyla elde edildi.
